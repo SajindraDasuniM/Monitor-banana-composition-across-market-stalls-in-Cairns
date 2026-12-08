@@ -6,7 +6,7 @@ from streamlit_autorefresh import st_autorefresh
 
 # Supabase credentials
 SUPABASE_URL = "https://lcbdukvqbskzcmthjcfn.supabase.co"
-SUPABASE_KEY = "sb_secret_hAo3OMZUUV-vBJ5hCz_c1g_MWvzgwet"
+SUPABASE_KEY = "xxxxxxxxx"
 supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
 
 st.set_page_config(page_title="Banana status Dashboard", layout="wide")
